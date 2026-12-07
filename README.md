@@ -1,5 +1,11 @@
 # The Last Light of Gullrock
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/shubings/makefun-pointclick-20261207/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/shubings/makefun-pointclick-20261207/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-point-and-click-game-20261206-2000)'s “Make the best point and click game” bounty ($100 in USDC).
+
 A complete, original point-and-click adventure that plays offline in a desktop browser.
 You are Mara Vane, keeper of the Gullrock light. A storm is an hour out, the great lamp
 is dark, old Tomás has dropped the lamp-room key in the tide pool, and a boat is still
